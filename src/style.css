@@ -1,0 +1,169 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  background: #f8f7f2;
+  color: #1a332b;
+  font:
+    16px "Manrope Variable",
+    sans-serif;
+}
+header,
+section,
+article,
+footer,
+button,
+b,
+nav {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+header,
+section,
+article,
+footer {
+  justify-content: space-between;
+}
+header {
+  padding: 20px 6%;
+  border-bottom: 1px solid #dadcd3;
+}
+header b {
+  font-size: 23px;
+  letter-spacing: -1px;
+}
+button {
+  background: none;
+  color: inherit;
+  font: inherit;
+  font-weight: 650;
+  font-size: 14px;
+  cursor: pointer;
+  border: 1px solid #ced2ca;
+  padding: 11px 16px;
+  border-radius: 8px;
+}
+nav button,
+footer button {
+  border-color: transparent;
+}
+button:hover,
+button[aria-pressed="true"] {
+  background: #e5e9dd;
+}
+button:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+main {
+  width: min(870px, 90%);
+  margin: 7vh auto;
+}
+small,
+p,
+footer {
+  color: #5d6e65;
+  font-size: 14px;
+}
+h1,
+h2 {
+  font: normal clamp(40px, 6vw, 65px) Georgia;
+  letter-spacing: -0.05em;
+  margin: 12px 0 30px;
+}
+article {
+  background:
+    repeating-radial-gradient(
+      ellipse at 48% 250%,
+      transparent 0 10px,
+      #ade5b61a 11px 12px,
+      transparent 13px 18px
+    ),
+    #123e32;
+  color: white;
+  padding: 5%;
+  border-radius: 18px;
+  margin-bottom: 25px;
+}
+article small,
+article p {
+  color: #d2e7db;
+}
+article h2 {
+  margin-bottom: 0;
+}
+strong,
+h3 {
+  font-size: 28px;
+  letter-spacing: -1px;
+}
+section,
+footer {
+  padding: 26px 0;
+  border-bottom: 1px solid #d5dad3;
+}
+section p {
+  margin: 5px 0;
+}
+footer {
+  border: none;
+}
+button.primary,
+aside button {
+  background: #d7f694;
+  color: #18392c;
+  border: 0;
+}
+button.primary:hover,
+aside button:hover {
+  background: #c0e76a;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+aside {
+  background: white;
+  border: 1px solid #ddd;
+  padding: 25px;
+  border-radius: 14px;
+}
+hr {
+  height: 18px;
+  border: 0;
+  background: #227354;
+  margin: 8px 0 25px;
+}
+[role="alert"] {
+  color: #a52a21;
+}
+@media (max-width: 660px) {
+  header,
+  section,
+  article,
+  footer {
+    flex-wrap: wrap;
+  }
+  nav {
+    order: 3;
+    gap: 0;
+  }
+  nav button {
+    padding: 10px;
+  }
+  article {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+  .grid {
+    display: block;
+  }
+  aside {
+    margin-bottom: 10px;
+  }
+  main {
+    margin: 24px auto;
+  }
+}
