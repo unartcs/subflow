@@ -1,8 +1,8 @@
 # Subflow
 
-A self-service billing demo for a fictional design studio. Open **Change plan**, switch to annual billing and pick a tier. Try declining the payment before confirming it, then check Activity. Schedule cancellation and restore renewal to see how the account changes.
+A self-service billing demo for a fictional design studio. Start with Overview for a summary of the subscription, activity and invoices. Open **Change plan**, switch to annual billing and pick a tier. Try declining the payment before confirming it, then check Invoices and Activity. Schedule cancellation and restore renewal to see how the account changes.
 
-The Worker calculates the full term price from the plan catalogue. Changes start a new simulated term without proration. The most recent 40 events are retained. Insights compares two illustrative signup funnels and switches the plan button wording. The figures are fixtures. There is no live experiment, payment processor, scheduled billing or account registration.
+The Worker calculates the full term price from the plan catalogue. Changes start a new simulated term without proration. The most recent 40 events are retained. Insights compares two illustrative signup funnels and switches the plan button wording. Usage, seats, card details, the initial twelve invoices and funnel figures are fixtures. The invoice list combines recent simulated checkouts with that sample history and supports filtered CSV exports. There is no live experiment, payment processor, scheduled billing or account registration.
 
 ## Local development
 
