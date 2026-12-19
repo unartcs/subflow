@@ -254,6 +254,21 @@ function App() {
               </button>
             )}
           </div>
+          {page === 0 && (
+            <section className="intro">
+              <div>
+                <span className="intro-label">INTERACTIVE PRODUCT DEMO</span>
+                <h2>Manage a subscription from start to finish.</h2>
+                <p>Subflow is a fictional SaaS customer portal. You are viewing the sample account for Fjord Design, a small design studio. Explore how customers manage their plan, payments and renewal without contacting support.</p>
+              </div>
+              <div className="intro-steps">
+                <button onClick={() => go(2)}><span>01</span><strong>Choose a plan</strong><small>Compare monthly and annual pricing</small></button>
+                <button onClick={() => go(1)}><span>02</span><strong>Manage renewal</strong><small>Cancel or restore your subscription</small></button>
+                <button onClick={() => go(3)}><span>03</span><strong>Review billing</strong><small>Explore sample invoices and export CSV</small></button>
+              </div>
+              <small>Demo only: no real payments, customer accounts or invoices. Changes are temporary.</small>
+            </section>
+          )}
           {error && <p role="alert">Couldn’t save. Please retry.</p>}
           {page === 0 && (
             <>
